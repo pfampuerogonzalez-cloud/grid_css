@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Luckiest+Guy&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    border: 0;
+}
+
+body {
+    font-family: "Lukiest", sans-serif;
+    font-size: 1.2rem;
+
+}
+
+.contenedor {
+    padding: 10px;
+    border: 10px solid;
+    border-color: blue;
+
+}
+
+.encabezado {
+grid-area: encabezado ;
+background-color: blueviolet;
+}
+
+.navegacion {
+    grid-area: navegacion;
+    background-color: aqua;
+}
+
+.menu_lateral {
+    grid-area: menu_lateral;
+    background-color: chartreuse;
+
+}
+
+.articulo {
+    grid-area: articulo;
+    background-color: cornflowerblue;
+
+}
+
+.pie_de_pagina {
+    grid-area: pie_de_pagina;
+    background-color:black;
+    color:aliceblue
+    
+}
+
+.contenedor {
+    display: grid;
+    grid-template:
+       "encabezado" 100px
+       "navegacion" 50px
+       "menu_lateral" 100px
+       "articulo" auto
+       "pie_de_pagina" 100px
+}
+
+
