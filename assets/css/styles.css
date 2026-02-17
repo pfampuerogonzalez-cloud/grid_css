@@ -6,9 +6,14 @@
     border: 0;
 }
 
+html {
+    height: 100%;
+}
+
 body {
     font-family: "Lukiest", sans-serif;
     font-size: 1.2rem;
+    min-height: 100%;
 
 }
 
